@@ -1,0 +1,53 @@
+@import url("https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Inter:wght@400;500;600&display=swap");
+
+:root {
+  --cp-ink: #071417;
+  --cp-surface: #0e2226;
+  --cp-line: #1d3a3f;
+  --cp-text: #eaf6f4;
+  --cp-orange: #ff7a2f;
+  --cp-ice: #7fe7dc;
+}
+
+body { background: var(--cp-ink); color: var(--cp-text); font-family: "Inter", system-ui, sans-serif; }
+h1, h2, h3, .cp-display, .navbar-brand, .cover, .cp-step { font-family: "Unbounded", system-ui, sans-serif; letter-spacing: -0.01em; }
+h1 { font-size: clamp(2.2rem, 5vw, 3.6rem); line-height: 1.08; }
+a { color: var(--cp-ice); }
+.lead { max-width: 60ch; }
+
+/* Навигация и кнопки */
+.cp-nav { background: var(--cp-ink); border-bottom: 1px solid var(--cp-line); }
+.cp-nav .nav-link.active { color: var(--cp-orange); }
+.btn-accent { background: var(--cp-orange); border-color: var(--cp-orange); color: var(--cp-ink); font-weight: 600; }
+.btn-accent:hover, .btn-accent:focus { background: #ff9559; border-color: #ff9559; color: var(--cp-ink); }
+
+/* Блоки и карточки */
+.cp-card { background: var(--cp-surface); border: 1px solid var(--cp-line); border-radius: 0.5rem; overflow: hidden; }
+.cp-featured { border-color: var(--cp-orange); }
+.cp-page-header { background: var(--cp-surface); border-bottom: 1px solid var(--cp-line); padding: 3.5rem 0 2.5rem; }
+.cp-cta { background: var(--cp-orange); color: var(--cp-ink); border-radius: 0.5rem; }
+.cp-step { font-size: 2rem; color: var(--cp-orange); line-height: 1; }
+.cp-footer { background: var(--cp-surface); border-top: 1px solid var(--cp-line); }
+
+/* Обложки игр: цвет и название вместо картинок */
+.cover { aspect-ratio: 16 / 9; display: flex; align-items: flex-end; padding: 1rem; font-weight: 800; font-size: 1.2rem; line-height: 1.1; }
+.carousel .cover { aspect-ratio: auto; height: 360px; padding: 2rem; font-size: 2.6rem; }
+.cover-1 { background: var(--cp-orange); color: var(--cp-ink); }
+.cover-2 { background: #1e4d52; color: var(--cp-text); }
+.cover-3 { background: var(--cp-ice); color: var(--cp-ink); }
+.cover-4 { background: #2b2350; color: var(--cp-text); }
+
+/* Аккордеоны, таблица, формы */
+.cp-accordion { --bs-accordion-bg: var(--cp-surface); --bs-accordion-btn-bg: var(--cp-surface); --bs-accordion-active-bg: #153035; --bs-accordion-active-color: var(--cp-text); --bs-accordion-border-color: var(--cp-line); }
+.cp-accordion .accordion-item { margin-bottom: 0.75rem; border-radius: 0.5rem !important; overflow: hidden; }
+.table { --bs-table-bg: var(--cp-surface); }
+.form-control, .form-select { background-color: var(--cp-ink); border-color: var(--cp-line); color: var(--cp-text); }
+.form-control:focus, .form-select:focus { border-color: var(--cp-orange); box-shadow: 0 0 0 0.2rem rgba(255, 122, 47, 0.25); }
+
+/* Адаптивность и доступность */
+@media (max-width: 576px) {
+  .carousel .cover { height: 240px; font-size: 1.8rem; padding: 1.25rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}
